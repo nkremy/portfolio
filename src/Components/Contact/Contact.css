@@ -163,3 +163,23 @@
     }
 }
 
+@media(max-width:400px){
+    .contact{
+        gap: 20px;
+        padding: 20px;
+        margin: 0px;
+    }
+    .contact-title h1{
+        font-size: 30px;
+    }
+    .contact-section{
+        gap: 20px;
+    }
+    .contact-left p{
+        text-align: justify;
+    }
+    .contact-right input, .contact-right textarea,.contact-submit{
+        width: 90%;
+        align-self: center;
+    }
+}

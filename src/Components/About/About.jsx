@@ -38,6 +38,9 @@ function About(){
                         <div className="about-skill">
                             <p>Spring boot</p><hr style={{width:"50%"}} />
                         </div>
+                         <div className="about-skill">
+                            <p>SQL</p><hr style={{width:"80%"}} />
+                        </div>
                     </div>
                 </div>
             </div>

@@ -108,3 +108,18 @@
         gap: 30px;
     }
 }
+@media(max-width:400px){
+    .services{
+        margin: 0px;
+        padding: 20px;
+    }
+    .services-title h1{
+        font-size: 2em;
+    }
+    .services-container{
+        grid-template-columns: 1fr;
+    }
+    .services-format{
+        gap: 10px;
+    }
+}

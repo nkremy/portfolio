@@ -79,3 +79,17 @@
         margin-bottom: 50px;
     }
 }
+
+@media(max-width:790px){
+    .footer-top-right{
+        flex-direction: column;
+    }
+}
+@media(max-width:400px){
+    .footer-email-input{
+        width: 90%;
+    }
+    .footer-subscribe{
+        padding: 10px;
+    }
+}

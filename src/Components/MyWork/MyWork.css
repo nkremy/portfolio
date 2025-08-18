@@ -91,3 +91,16 @@
         margin: 50px auto;
     }
 }
+@media(max-width:400px){
+    .mywork{
+        gap: 10px;
+        padding-top: 0px;
+    }
+    .mywork-title h1{
+        font-size: 1.7em;
+    }
+    .mywork-showmore {
+        font-size: 15px;
+        padding: 10px;
+    }
+}

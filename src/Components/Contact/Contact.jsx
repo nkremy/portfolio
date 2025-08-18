@@ -38,7 +38,7 @@ export function Contact(){
             <div className="contact-section">
                 <div className="contact-left">
                     <h1>Let's talk</h1>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda repellat saepe ex distinctio obcaecati, itaque culpa incidunt! Explicabo quasi iste accusantium aperiam alias odit laudantium, commodi pariatur! Officia, in blanditiis?</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assur adipisicing elit. Assur adipisicing elit. Assumenda repellat saepe ex distinctio obcaecati, itaque culpa incidunt! Explicabo quasi iste accusantium aperiam alias odit laudantium, commodi pariatur! Officia, in blanditiis?</p>
                     <div className="contact-details">
                         <div className="contact-detail">
                             <img src={mail_icon} alt="" width={40} />
